@@ -6,8 +6,7 @@ fun main() {
     part1("src/main/kotlin/com/aoc/day2/test-input.txt")
     part1("src/main/kotlin/com/aoc/day2/input.txt")
     println()
-    //part2("src/main/kotlin/com/aoc/day2/test-input.txt")
-    //part2("src/main/kotlin/com/aoc/day2/input.txt")
+    part2("src/main/kotlin/com/aoc/day2/input.txt")
 }
 
 fun part1(inputFile: String) {
@@ -22,7 +21,12 @@ fun part1(inputFile: String) {
         position = nextPosition
     }
     println(result)
+}
 
+fun part2(inputFile:String) {
+    // Assumption: Input has all 6 colors: Only 6-steps except 5 5-steps
+    val input = File(inputFile).readLines()[0]
+    println(input.length * 6 - 5)
 }
 
 fun waypointToInt(waypoint: Char) : Int {
